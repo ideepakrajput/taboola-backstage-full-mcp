@@ -1,0 +1,64 @@
+{
+  "name": "@ideepakrajput/taboola-backstage-full-mcp",
+  "version": "1.1.0",
+  "description": "Full-coverage MCP server for the Taboola Backstage API — every endpoint (campaigns, creatives, audiences, conversions, targeting, reporting, publishers, dictionaries) exposed as a typed tool.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ideepakrajput/taboola_backstage_mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ideepakrajput/taboola_backstage_mcp/issues"
+  },
+  "homepage": "https://github.com/ideepakrajput/taboola_backstage_mcp#readme",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "taboola-backstage-full-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    ".env.example"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "taboola",
+    "backstage",
+    "backstage-api",
+    "ads",
+    "advertising",
+    "campaigns",
+    "audiences",
+    "reporting",
+    "cursor",
+    "claude",
+    "claude-desktop",
+    "chatgpt",
+    "ai-tools"
+  ],
+  "author": "ideepakrajput",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.5",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
